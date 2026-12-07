@@ -1,3 +1,47 @@
-/final_model.keras
-/ven
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+mini-rag/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Vector databases
+faiss_index/
+vector_store/
+chroma_db/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
