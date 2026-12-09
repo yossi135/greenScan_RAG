@@ -1,0 +1,15 @@
+streamlit==1.68.0
+Pillow==13.0.0
+langchain==1.5.2
+langchain-core==1.9.2
+langchain-openai==1.8.7
+langchain-community==0.4.2
+faiss-cpu==1.16.1
+python-dotenv==1.2.4
+TensorFlow== 2.18.0
+Keras== 3.8.0
+Pandas== 2.2.3
+NumPy== 1.26.4
+Matplotlib== 3.7.2
+Seaborn== 0.12.2
+Scikit-learn== 1.2.2
