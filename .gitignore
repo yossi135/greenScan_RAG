@@ -28,7 +28,6 @@ Thumbs.db
 
 # Model files
 *.h5
-*.keras
 *.pkl
 *.joblib
 *.pt
