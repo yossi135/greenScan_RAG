@@ -2,11 +2,11 @@ streamlit
 Pillow
 langchain
 langchain-core
-langchain-openai
 langchain-community
+langchain-groq
+sentence-transformers
 faiss-cpu
 python-dotenv
-TensorFlow
-Keras
-Pandas
-NumPy
+tensorflow
+pandas
+numpy
