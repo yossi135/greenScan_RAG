@@ -51,7 +51,7 @@ def create_response(question: str) -> str:
     context = "\n".join(doc.page_content for doc in docs)
 
     llm = ChatGroq(
-        model="llama-3.1-8b-instant",
+        model="qwen/qwen3.8-27b",
         api_key=_get_groq_api_key(),
         temperature=0.0,
     )
